@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Justin Tomlinson. Designer-engineer. Co-founder and CEO of Mora."><style>
-:root{--bg:#f7f7f7;--line:#e6e6e6;--fg:#1c1c1c;--sub:#6b6b6b;--acc:#e5502d}
-@media (prefers-color-scheme:dark){:root{--bg:#161616;--line:#2c2c2c;--fg:#f4f4f4;--sub:#9a9a9a;--acc:#ff6a45}}
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="Justin Tomlinson. Designer-engineer. Co-founder and CEO of Mora. Cambridge, Massachusetts."><style>
+:root{--bg:#fafafa;--line:#dcdcdc;--fg:#111;--sub:#6c6c6c;--tile:#eaeaea;--ink:#111}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--line:#303030;--fg:#f2f2f2;--sub:#939393;--tile:#262626;--ink:#f2f2f2}}
 text{font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif}
 </style>
-<text x="0" y="62" font-size="46" font-weight="600" fill="var(--fg)" letter-spacing="-1">Justin Tomlinson</text>
-<text x="0" y="100" font-size="20" fill="var(--sub)">Designer-engineer. Co-founder and CEO of Mora.</text>
-<text x="0" y="128" font-size="15" fill="var(--sub)">Cambridge, MA · Master's student at Harvard</text>
-<rect x="0" y="142" width="48" height="3" fill="var(--acc)"/></svg>
+<text x="0" y="52" font-size="44" font-weight="600" fill="var(--fg)" letter-spacing="-1.2">Justin Tomlinson</text>
+<text x="0" y="86" font-size="18" fill="var(--sub)">Designer-engineer. Co-founder and CEO of Mora.</text>
+<text x="0" y="110" font-size="14" fill="var(--sub)">Cambridge, Massachusetts</text></svg>

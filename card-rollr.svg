@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" role="img" aria-label="Rollr. Operations software. Quotes, crew schedules and invoices for paving companies. In use at Hyder Paving."><style>
-:root{--bg:#f7f7f7;--line:#e6e6e6;--fg:#1c1c1c;--sub:#6b6b6b;--acc:#e5502d}
-@media (prefers-color-scheme:dark){:root{--bg:#161616;--line:#2c2c2c;--fg:#f4f4f4;--sub:#9a9a9a;--acc:#ff6a45}}
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="Rollr. Operations software. Quotes, crew schedules and invoices for paving companies. In use at Hyder Paving."><style>
+:root{--bg:#fafafa;--line:#dcdcdc;--fg:#111;--sub:#6c6c6c;--tile:#eaeaea;--ink:#111}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--line:#303030;--fg:#f2f2f2;--sub:#939393;--tile:#262626;--ink:#f2f2f2}}
 text{font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif}
 </style>
-<rect x="0.5" y="0.5" width="439" height="159" rx="10" fill="var(--bg)" stroke="var(--line)"/>
-<text x="24" y="34" font-size="12" fill="var(--acc)">Operations software</text>
-<text x="24" y="60" font-size="22" font-weight="600" fill="var(--fg)" letter-spacing="-0.4">Rollr</text>
-<text x="24" y="84" font-size="14" fill="var(--sub)">Quotes, crew schedules and invoices for paving</text><text x="24" y="104" font-size="14" fill="var(--sub)">companies.</text>
-<text x="24" y="146" font-size="12" fill="var(--sub)">In use at Hyder Paving</text></svg>
+<rect x="0.5" y="0.5" width="439" height="169" rx="8" fill="var(--bg)" stroke="var(--line)"/>
+<g transform="translate(24 20)"><rect width="48" height="48" rx="10" fill="#5266EB"/><g transform="translate(9.5 14) scale(0.69)" fill="#fff"><path d="M14.72 7.65A11 11 0 1 0 18.6 25.95A14.5 14.5 0 0 1 14.72 7.65Z" opacity="0.45"/><path d="M14.72 7.65A14.5 14.5 0 1 1 18.6 25.95A11 11 0 0 0 14.72 7.65Z"/></g></g>
+<text x="84" y="40" font-size="19" font-weight="600" fill="var(--fg)" letter-spacing="-0.3">Rollr</text>
+<text x="84" y="60" font-size="13" fill="var(--sub)">Operations software</text>
+<text x="24" y="100" font-size="14" fill="var(--fg)">Quotes, crew schedules and invoices for paving</text><text x="24" y="120" font-size="14" fill="var(--fg)">companies.</text>
+<line x1="24" y1="140" x2="416" y2="140" stroke="var(--line)"/>
+<text x="24" y="159" font-size="12" fill="var(--sub)">In use at Hyder Paving</text></svg>
