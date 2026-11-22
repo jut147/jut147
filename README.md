@@ -4,7 +4,7 @@ I design software and write the code. I start by learning how the work gets done
 
 <a href="https://www.mora-marketer.com"><img alt="Mora. Turns one ad into a campaign for Meta, Google and LinkedIn. Early access." src="./card-mora.svg" width="49%"></a>
 <a href="https://www.rollrpro.com"><img alt="Rollr. Quotes, crew schedules and invoices for paving companies. In use at Hyder Paving." src="./card-rollr.svg" width="49%"></a>
-<a href="https://www.mytalvo.com"><img alt="Talvo. Reads part specs from a drawing. Live." src="./card-talvo.svg" width="49%"></a>
+<a href="https://www.mytalvo.com"><img alt="Talvo. Quote-to-invoice software for CNC machine shops. Live." src="./card-talvo.svg" width="49%"></a>
 <a href="https://justin-tomlinson.vercel.app/research/before-ai-runs-your-marketing.pdf"><img alt="Before AI Runs Your Marketing. A 31-page research report written with Clayton Walker, November 2026." src="./card-report.svg" width="49%"></a>
 
 Open source: [mora-claude-plugin](https://github.com/Mora-AI-Content-Studio/mora-claude-plugin), the Mora plugin for coding assistants.
