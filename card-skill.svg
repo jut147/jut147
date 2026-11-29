@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="The LinkedIn agent skill. Open source. Twelve Claude skills for running a LinkedIn account. MIT licensed."><style>
+:root{--bg:#fafafa;--line:#dcdcdc;--fg:#111;--sub:#6c6c6c;--tile:#eaeaea;--ink:#111}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--line:#303030;--fg:#f2f2f2;--sub:#939393;--tile:#262626;--ink:#f2f2f2}}
+text{font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif}
+</style>
+<rect x="0.5" y="0.5" width="439" height="169" rx="8" fill="var(--bg)" stroke="var(--line)"/>
+<g transform="translate(24 20)"><rect width="48" height="48" rx="10" fill="#111111"/><text x="24" y="32" text-anchor="middle" font-size="22" font-weight="600" fill="#fff">12</text></g>
+<text x="84" y="40" font-size="19" font-weight="600" fill="var(--fg)" letter-spacing="-0.3">LinkedIn agent skill</text>
+<text x="84" y="60" font-size="13" fill="var(--sub)">Open source</text>
+<text x="24" y="100" font-size="14" fill="var(--fg)">Twelve Claude skills that write posts and</text><text x="24" y="120" font-size="14" fill="var(--fg)">comments and plan the week.</text>
+<line x1="24" y1="140" x2="416" y2="140" stroke="var(--line)"/>
+<text x="24" y="159" font-size="12" fill="var(--sub)">Public on GitHub · MIT</text></svg>
