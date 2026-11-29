@@ -6,6 +6,8 @@ I design software and write the code. I start by learning how the work gets done
 <a href="https://www.rollrpro.com"><img alt="Rollr. Quotes, crew schedules and invoices for paving companies. In use at Hyder Paving." src="./card-rollr.svg" width="49%"></a>
 <a href="https://www.mytalvo.com"><img alt="Talvo. Quote-to-invoice software for CNC machine shops. Live." src="./card-talvo.svg" width="49%"></a>
 <a href="https://justin-tomlinson.vercel.app/research/before-ai-runs-your-marketing.pdf"><img alt="Before AI Runs Your Marketing. A 31-page research report written with Clayton Walker, November 2026." src="./card-report.svg" width="49%"></a>
+<a href="https://github.com/Mora-AI-Content-Studio/mora-claude-plugin"><img alt="Mora for Claude. Open source. A read-only connector that gives Claude your real brand, posts and ad results. MIT licensed." src="./card-claude.svg" width="49%"></a>
+<a href="https://github.com/jut147/linkedin-agent-skill"><img alt="The LinkedIn agent skill. Open source. Twelve Claude skills that write posts and comments and plan the week. MIT licensed." src="./card-skill.svg" width="49%"></a>
 
 <a href="https://www.producthunt.com/products/respired-io/launches/mora-marketer">
   <picture>
@@ -14,6 +16,6 @@ I design software and write the code. I start by learning how the work gets done
   </picture>
 </a>
 
-Open source: [Mora for Claude](https://github.com/Mora-AI-Content-Studio/mora-claude-plugin), a read-only connector that gives Claude your real brand, posts and ad results. [Set it up in two minutes](https://www.mora-marketer.com/help/connections/connect-claude).
+Set up Mora for Claude in two minutes: [the guide](https://www.mora-marketer.com/help/connections/connect-claude).
 
 [Portfolio](https://justin-tomlinson.vercel.app) · [LinkedIn](https://www.linkedin.com/in/justintomlinson1/) · [hello@mora-marketer.com](mailto:hello@mora-marketer.com)
