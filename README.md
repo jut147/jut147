@@ -14,6 +14,6 @@ I design software and write the code. I start by learning how the work gets done
   </picture>
 </a>
 
-Open source: [mora-claude-plugin](https://github.com/Mora-AI-Content-Studio/mora-claude-plugin), the Mora plugin for coding assistants.
+Open source: [Mora for Claude](https://github.com/Mora-AI-Content-Studio/mora-claude-plugin), a read-only connector that gives Claude your real brand, posts and ad results. [Set it up in two minutes](https://www.mora-marketer.com/help/connections/connect-claude).
 
 [Portfolio](https://justin-tomlinson.vercel.app) · [LinkedIn](https://www.linkedin.com/in/justintomlinson1/) · [hello@mora-marketer.com](mailto:hello@mora-marketer.com)
