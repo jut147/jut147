@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="Mora for Claude. Open source. A read-only connector that gives Claude your real brand, posts and ad results. MIT licensed."><style>
+:root{--bg:#fafafa;--line:#dcdcdc;--fg:#111;--sub:#6c6c6c;--tile:#eaeaea;--ink:#111}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--line:#303030;--fg:#f2f2f2;--sub:#939393;--tile:#262626;--ink:#f2f2f2}}
+text{font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif}
+</style>
+<rect x="0.5" y="0.5" width="439" height="169" rx="8" fill="var(--bg)" stroke="var(--line)"/>
+<g transform="translate(24 20)"><rect width="48" height="48" rx="10" fill="#0c3a46"/><g transform="translate(9 9) scale(0.625)" fill="#fff"><path d="M8.77 6.77C9.8 10.46 11.39 15.29 13.44 18.42C14.91 20.67 16.23 21.48 18.79 22.73C21.59 24.1 25.35 25.76 29.38 29.02C33.44 32.3 36.72 36.35 39.53 40.97A23 23 0 0 0 8.77 6.77ZM5.02 11.01C6.12 14.46 7.61 18.39 9.61 21.34C11.92 24.74 14.23 25.86 17.63 27.5C20.39 28.84 23.66 30.42 27.1 33.37C30.49 36.27 33.25 39.83 35.65 43.83A23 23 0 0 1 31.25 45.83C28.9 41.99 26.39 38.97 23.49 36.6C19.87 33.64 16.43 32.34 13.36 30.75C10.92 29.48 8.68 28.02 6.54 25.27C4.67 22.88 3.24 19.97 2.07 17.05A23 23 0 0 1 5.02 11.01ZM1.07 25.81C2.72 28.44 4.55 30.53 6.76 32.25C10.5 35.16 14.29 36.23 18.01 38.57C20.88 40.37 23.5 42.79 26.23 46.89A23 23 0 0 1 20.07 46.66C17.19 43.28 14.57 42.02 11.37 40.47C9.38 39.51 7.18 38.45 4.94 36.87A23 23 0 0 1 1.07 25.81Z"/></g></g>
+<text x="84" y="40" font-size="19" font-weight="600" fill="var(--fg)" letter-spacing="-0.3">Mora for Claude</text>
+<text x="84" y="60" font-size="13" fill="var(--sub)">Open source</text>
+<text x="24" y="100" font-size="14" fill="var(--fg)">A read-only connector that gives Claude your</text><text x="24" y="120" font-size="14" fill="var(--fg)">real brand, posts and ad results.</text>
+<line x1="24" y1="140" x2="416" y2="140" stroke="var(--line)"/>
+<text x="24" y="159" font-size="12" fill="var(--sub)">36 read tools · MIT</text></svg>
