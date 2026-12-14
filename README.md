@@ -7,6 +7,8 @@ I design software and write the code. I start by learning how the work gets done
 <a href="https://www.mytalvo.com"><img alt="Talvo. Quote-to-invoice software for CNC machine shops. Live." src="./card-talvo.svg" width="49%"></a>
 <a href="https://justin-tomlinson.vercel.app/research/before-ai-runs-your-marketing.pdf"><img alt="Before AI Runs Your Marketing. A 31-page research report written with Clayton Walker, November 2026." src="./card-report.svg" width="49%"></a>
 <a href="https://github.com/Mora-AI-Content-Studio/mora-claude-plugin"><img alt="Mora for Claude. Open source. A read-only connector that gives Claude your real brand, posts and ad results. MIT licensed." src="./card-claude.svg" width="49%"></a>
+<a href="https://github.com/Mora-AI-Content-Studio/mora-paid-ads-claude-plugin"><img alt="Mora AI for Paid Ads. Open source. A Claude plugin that reads your Meta, Google and LinkedIn ad accounts in Mora. MIT licensed." src="./card-paid-ads.svg" width="49%"></a>
+<a href="https://github.com/Mora-AI-Content-Studio/threadreceipt"><img alt="threadreceipt. Open source. Turns an X post or thread into Markdown or JSON for an agent, and says what is missing. MIT licensed." src="./card-threadreceipt.svg" width="49%"></a>
 <a href="https://github.com/jut147/linkedin-agent-skill"><img alt="The LinkedIn agent skill. Open source. Twelve Claude skills that write posts and comments and plan the week. MIT licensed." src="./card-skill.svg" width="49%"></a>
 
 <a href="https://www.producthunt.com/products/respired-io/launches/mora-marketer">
